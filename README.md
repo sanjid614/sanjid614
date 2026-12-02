@@ -1,16 +1,15 @@
-## Hi there 👋
+# Hi, I'm Sanjid Ud Dowla
 
-<!--
-**sanjid614/sanjid614** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Master's student in Full-Stack Software Engineering at JAMK University of Applied Sciences, Jyväskylä, Finland.
+B.Sc. in Software Engineering (Data Science major) from Daffodil International University.
 
-Here are some ideas to get you started:
+**Skills:** Python, JavaScript, SQL, Flask, Django, scikit-learn, TensorFlow, PyTorch, Pandas, Git, Docker basics
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Looking for:** remote or part-time junior, internship and thesis roles in software development, data and AI/ML.
+
+**Projects:**
+- [taskflow-api](https://github.com/sanjid614/taskflow-api): REST API for projects and tasks with Flask and JWT
+- [review-sentiment](https://github.com/sanjid614/review-sentiment): sentiment analysis of reviews with scikit-learn and a web demo
+- [brain-tumor-subtype](https://github.com/sanjid614/brain-tumor-subtype): MRI brain tumour classification
+
+Learning Finnish at Metropolia · [LinkedIn](https://www.linkedin.com/in/sanjid-dowla-/)
