@@ -1,4 +1,4 @@
-# Hi, I'm Sanjid Ud Dowla
+# Hi, I'm Sanjid U. Dowla
 
 Master's student in Full-Stack Software Engineering at JAMK University of Applied Sciences, Jyväskylä, Finland.
 B.Sc. in Software Engineering (Data Science major) from Daffodil International University.
